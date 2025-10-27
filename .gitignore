@@ -38,8 +38,8 @@ branch/
 branches/
 
 # ignore folders with javadoc (generated)
-doc/
-docs/
+# doc/
+# docs/
 
 # ignore log directories and *.log files (generated)
 log/
